@@ -16,15 +16,15 @@ Request Headers: None
 
 Request Body: 
 
-`{`
+    {
 
-   `"nomeRecebedor": "Hulk",`
+        "nomeRecebedor": "Hulk",
 
-   `"cpfRecebedor": "123456789",`
+        "cpfRecebedor": "123456789",
 
-   `"dataHoraEntrega": "1970-01-01 02:00:00"`
+        "dataHoraEntrega": "1970-01-01 02:00:00"
 
-`}`
+    }
 
 Possible responses: 200 (Update succeded), 404 (Order not exist, data not found), 400 (Bad request, obligatory parameters missing), 500 (Update not succeded)
 
